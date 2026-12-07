@@ -3,7 +3,7 @@ module github.com/crypt0rr/SpeeDNS
 go 1.26.0
 
 require (
-	github.com/miekg/dns v1.1.73
+	github.com/miekg/dns v1.1.74
 	github.com/quic-go/quic-go v0.66.0
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/pflag v1.1.0
